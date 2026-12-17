@@ -1,30 +1,43 @@
-# Chief Command Center releases
+# Chief Command Center
 
-Signed releases of [Chief Command Center](https://github.com/TheWikiWatch/chief-command-center), a Windows app that
-gives you a chief of staff (no source here; the code is in that repository). Windows 10 (version 2004 or later) or
-Windows 11, 64-bit.
+**A personal AI assistant for Windows.** Chat by voice or text, turn notes into tasks, and manage your AI helpers from one dashboard.
 
-## Install
+## [Download Chief for Windows ↗](https://github.com/TheWikiWatch/chief-command-center-releases/releases/download/v0.1.62/Chief-Command-Center-setup-0.1.62.zip)
 
-1. Open the [latest release](https://github.com/TheWikiWatch/chief-command-center-releases/releases/latest) and
-   download **`Chief-Command-Center-setup-<version>.zip`** (the `.msix` next to it is what the app's updater uses).
-   Unzip it; don't run it from inside the zip.
-2. Double-click **`Install Chief.cmd`**. It checks the package's signature, then asks for the first 8 characters of
-   the publisher certificate's fingerprint. Compare with the fingerprint you were sent, or with this one:
+**Version 0.1.62** · Early testing · 64-bit Windows · ZIP download, 1.41 GB
 
-   `AE12F08579ADD8AFB6C8593B7C97A76EA5A2070C`
+| Before you install | What you need |
+| --- | --- |
+| Windows | Windows 11 or Windows 10 version 2004 or later |
+| Storage | 6 GB free on the installation drive, plus room to download and extract the ZIP |
+| Verification | The full 40-character certificate fingerprint from the person who invited you |
+| Setup | Administrator approval and a sign-in or API key for an AI provider |
 
-   If they don't match, stop: the folder isn't the published one.
-3. If the PC has more than one drive with room, it asks which drive to install on (only the program goes there,
-   about 3 GB; your chats, notes and settings stay in your user folder). Updates stay on that drive.
-4. Windows asks for administrator permission once, to trust that certificate for app packages (the builds are
-   signed with the project's own certificate, not yet a publicly trusted one). If SmartScreen says it protected
-   your PC, click **More info**, then **Run anyway**.
-5. Chief opens and walks you through connecting an AI model and your notes folder.
+## Install in four steps
 
-## Updates
+1. **Extract the ZIP.** In Downloads, right-click `Chief-Command-Center-setup-0.1.62.zip` and choose **Extract All**. Open the extracted folder.
+2. **Run `Install Chief.cmd`.** Compare the fingerprint shown by the installer with the one you received separately from a trusted contact. If they match, paste all **40 characters** from that message.
+3. **Choose a drive** if prompted. Chief uses its own signing certificate. Windows may ask for administrator approval to trust that certificate for app packages. Proceed only if you trust the publisher.
+4. **Open Chief** and follow the setup screens to connect an AI provider and choose your notes folder.
 
-The app checks this repository at launch and once a day, with no key needed, and shows an "Update available" card;
-nothing installs until you click it. Each release carries `release.json`, signed with the project's release key
-(`release.json.sig`), which names the package's SHA-256: the app verifies both before installing, so a file swapped
-on this page can't be installed as an update. `*.cdx.json` is the release's bill of materials.
+> [!IMPORTANT]
+> **Missing fingerprint or a mismatch?** Stop and ask the person who sent you this page to confirm the full fingerprint through a separate trusted channel. Never copy the value from the installer itself as proof.
+
+## Already using Chief?
+
+Open **Settings → Updates** to check for a new version. Chief verifies updates before installation. Your chats, notes and settings stay in your Windows user folder.
+
+<details>
+<summary>Verify the download or find release notes</summary>
+
+The setup ZIP for 0.1.62 has this SHA-256 checksum.
+
+```text
+34c503e9c9ca2cbe79ea4b1566918779797110552c9a94e37da77c9363fa09b2
+```
+
+The setup ZIP includes the installer, certificate and app package. You can ignore the separate updater files.
+
+[Release notes](https://github.com/TheWikiWatch/chief-command-center-releases/releases/tag/v0.1.62) · [All releases](https://github.com/TheWikiWatch/chief-command-center-releases/releases) · [Source code](https://github.com/TheWikiWatch/chief-command-center)
+
+</details>
